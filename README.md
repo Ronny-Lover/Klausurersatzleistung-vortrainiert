@@ -1,15 +1,19 @@
-# ⚽ Bolzplatzradar – selbsttrainiertes Modell
+
+## `README-vortrainiertes-modell.md`
+
+```markdown
+# ⚽ Bolzplatzradar – vortrainiertes Modell
 
 Bolzplatzradar ist eine Streamlit-Demo, mit der Nutzer Beispielplätze filtern und ein Foto zur Einschätzung der Platz-Auslastung hochladen können.
 
-Diese Variante verwendet ein **selbsttrainiertes Keras-Modell**, das mit eigenen Bolzplatzbildern für die vier Auslastungsklassen trainiert wurde.
+Diese Variante verwendet ein **vortrainiertes Modell als Ausgangspunkt**, das für die vier Bolzplatz-Auslastungsklassen angepasst und feinabgestimmt wurde.
 
 ## Funktionen
 
 - Suche nach Platzname oder Stadtteil
 - Filter nach Auslastung und Untergrund
 - Sortierung nach Spielerzahl oder Entfernung
-- Foto-Upload und Vorhersage mit dem selbsttrainierten Modell
+- Foto-Upload und Vorhersage mit dem angepassten Modell
 - Beispielkarten mit Platzdaten
 
 > Die Platzliste enthält Demodaten und ist nicht mit einer Live-Datenbank oder Standort-API verbunden.
